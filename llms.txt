@@ -1,0 +1,17 @@
+# Squeezing simulation cutoffs
+
+> How many consecutive Fock pair levels reproduce both the state and the physical squeezed noise of vacuum evolution?
+
+## Read by question
+
+- [Overview](README.md) gives the counterexample and level costs. [Scientific route](science/README.md) explains the crossover.
+- [Which experiment?](science/model.md) fixes the phase, gain, single-mode P or normalized two-mode position difference, squared overlap with the full state, and physical second moment. Keep the top output contribution.
+- [Why can noise diverge when fidelity approaches one?](science/hard-boundary.md) Sections 1–3 derive the flux and reflected amplitude. Section 4 treats the overlap deficit. Section 5 inverts the transition at fixed tolerance.
+- [How can we avoid reflection?](science/taper.md) The static cubic profile attenuates upper links. Sections 1–4 control the state and weighted differences at every time. Section 5 gives the fixed-accuracy and joint-precision converses.
+- [Learning bridge](learning/README.md) translates Weedbrook et al. into the physical conventions. [Thirty milestones](learning/milestones.md) connects the optics to the proofs.
+- [Prior work](references/README.md) distinguishes finite evolution, projection and optimization over finite states.
+- [Reproduction](verification/README.md) documents the checks in [run_all.py](verification/run_all.py).
+
+## Keep the claims separate
+
+The gain grows with dimension in the sharp transition. For a hard wall, fidelity and relative variance require different dimensions. The taper matches the order required for joint accuracy on the prescribed ladder. This result prices retained levels in ideal dynamics. It supplies no gate, sample or hardware advantage.

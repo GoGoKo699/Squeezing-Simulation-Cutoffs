@@ -72,13 +72,13 @@ V=\frac1a\sum_{j=0}^{N-1}
 \left|\sqrt{j+a}\,u_j-\sqrt{j+1}\,u_{j+1}\right|^2.
 ```
 
-The term at $`j=N-1`$ is essential. For $`v`$ the infinite sum gives $`e^{-2t}`$, since $`\sum_j(j+a)v_j^2=a\cosh^2 t`$.
+The term at $`j=N-1`$ is essential. The infinite sum gives $`e^{-2t}`$, since $`\sum_j(j+a)v_j^2=a\cosh^2 t`$.
 
 Let $`K_+`$ raise each site below the last with weight $`b_j`$ and annihilate the last basis vector. Let $`K_-=K_+^\dagger`$, $`K_0`$ have diagonal $`j+a/2`$, and $`\Pi`$ project onto site $`N-1`$. Direct multiplication gives
 
 ```math
 \begin{aligned}
-[K_-,K_+]&=2K_0-b_{N-1}^2 \Pi,\\
+\left[K_-,K_+\right]&=2K_0-b_{N-1}^2 \Pi,\\
 aV&=\langle 2K_0-K_+-K_-\rangle_u.
 \end{aligned}
 ```
